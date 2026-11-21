@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#081C15"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#74C69D"/>
+      <stop offset="100%" stop-color="#40916C"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <!-- Outer Rounded Container -->
+  <rect x="40" y="40" width="720" height="720" rx="160" fill="url(#bgGrad)" stroke="#2D6A4F" stroke-width="8"/>
+  
+  <!-- Stylized Agricultural Leaf -->
+  <path d="M400,160 C530,280 570,440 480,580 C440,620 420,640 400,640 C380,640 360,620 320,580 C230,440 270,280 400,160 Z" fill="url(#leafGrad)" opacity="0.9"/>
+  
+  <!-- Leaf Veins -->
+  <path d="M400,180 L400,620" stroke="#1B4332" stroke-width="8" stroke-linecap="round"/>
+  <path d="M400,320 L470,270" stroke="#1B4332" stroke-width="6" stroke-linecap="round"/>
+  <path d="M400,400 L490,370" stroke="#1B4332" stroke-width="6" stroke-linecap="round"/>
+  <path d="M400,320 L330,270" stroke="#1B4332" stroke-width="6" stroke-linecap="round"/>
+  <path d="M400,400 L310,370" stroke="#1B4332" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Analytics Line Chart & Upward Trend Symbol -->
+  <polyline points="180,540 280,460 380,500 480,340 620,220" fill="none" stroke="#D97706" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <polyline points="180,540 280,460 380,500 480,340 620,220" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Arrow Head -->
+  <polygon points="640,200 590,210 630,250" fill="#D97706"/>
+
+  <!-- Analytics Nodes -->
+  <circle cx="180" cy="540" r="14" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="280" cy="460" r="14" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="380" cy="500" r="14" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="480" cy="340" r="14" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="620" cy="220" r="14" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+</svg>
